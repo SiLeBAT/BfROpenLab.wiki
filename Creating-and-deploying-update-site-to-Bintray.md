@@ -2,5 +2,7 @@
 
 2. Then you have to build the new update site. Therefore open **site.xml** in the **de.bund.bfr.knime.update.p2** and press **Build All**. By doing so **artifacts.jar** and **content.jar** will be updated and all features and plugins with an incremented version number will be built.
 
-3. Afterwards **artifacts.jar**, **content.jar** and all created **jar** files must be uploaded to Bintray. This can be done with the **DeployToBintray.groovy** in the **de.bund.bfr.knime.update.p2.deploy** project. Adjust the proxy settings if necessary and then just run the script. You must enter your Bintray user name and API key.
+3. Afterwards **artifacts.jar**, **content.jar** and all created **jar** files must be uploaded to Bintray. This can be done with the **DeployToBintray.groovy** script in the **de.bund.bfr.knime.update.p2.deploy** project. Adjust the proxy settings if necessary and then just run the script. You must enter your Bintray user name and API key.
+
+4. After uploading to Bintray all generated **jars** except for **artifacts.jar** and **content.jar** can be deleted locally. The updated **artifacts.jar** and **content.jar** must be committed to GitHub.
 
