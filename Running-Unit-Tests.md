@@ -1,0 +1,1 @@
+To run all unit tests open the **de.bund.bfr.knime.test** project and select **Run As** < **JUnit Plug-in Test** for **AllTests.java**. This will execute the test workflows from **de.bund.bfr.knime.testflows** and all unit tests from other plug-ins.
